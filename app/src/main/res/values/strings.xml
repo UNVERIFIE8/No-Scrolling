@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">No Scrolling</string>
+    <string name="accessibility_service_label">No Scrolling — Scroll Shield</string>
+    <string name="accessibility_service_description">Detects and stops TikTok, YouTube Shorts, Instagram Reels, Facebook Reels, and infinite scrolling based on your chosen shield mode. No personal data is collected or shared.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_stats">Settings</string>
+
+    <!-- Accessibility Permission Banner -->
+    <string name="perm_title_needed">Accessibility Permission Needed</string>
+    <string name="perm_desc_needed">Turn on the No Scrolling service in Settings to detect and block short-form feeds.</string>
+    <string name="perm_btn_grant">Grant Access</string>
+    <string name="perm_title_active">Shield Service Active</string>
+    <string name="perm_desc_active">Real-time scroll detection is running in the background.</string>
+    <string name="perm_guide_title">How to Enable?</string>
+    <string name="perm_guide_step1">1. Tap "Open Settings" below.</string>
+    <string name="perm_guide_step2">2. Open "Installed Apps" or "Downloaded Services".</string>
+    <string name="perm_guide_step3">3. Select "No Scrolling" and turn the switch on.</string>
+    <string name="perm_go_settings">Open Settings</string>
+
+    <!-- Modes & Scopes -->
+    <string name="mode_full_block">Full Block</string>
+    <string name="mode_full_block_desc">Immediately blocks Reels, Shorts, or selected apps</string>
+    <string name="mode_curious">Curious Mode</string>
+    <string name="mode_curious_desc">Grants a limited number of short breaks per day</string>
+    <string name="mode_follow_global">Global</string>
+    <string name="scope_reels_only">Reels &amp; Shorts Only</string>
+    <string name="scope_full_app">Full App</string>
+
+    <!-- Home Screen -->
+    <string name="shield_on">Scroll Shield Active</string>
+    <string name="shield_off">Scroll Shield Paused</string>
+    <string name="shield_paused">Pause Timer Running</string>
+    <string name="shield_schedule_active">Focus Schedule Active</string>
+    <string name="pause_section_title">Temporary Pause Timer</string>
+    <string name="pause_5m">5 min</string>
+    <string name="pause_15m">15 min</string>
+    <string name="pause_30m">30 min</string>
+    <string name="pause_custom">Custom</string>
+    <string name="pause_resume_now">Resume Shield Now</string>
+    <string name="today_summary_title">Today\'s Productivity Summary</string>
+    <string name="stat_blocked_today">Scrolls Saved</string>
+    <string name="stat_minutes_saved">Minutes Saved</string>
+    <string name="stat_curious_left">Curious Left</string>
+
+    <!-- Apps Screen -->
+    <string name="apps_search_hint">Search apps...</string>
+    <string name="filter_all">All Apps</string>
+    <string name="filter_social">Social</string>
+    <string name="filter_active">Active Shield</string>
+
+    <!-- Interception Screen -->
+    <string name="intercept_headline_full">Focus Time Is Active</string>
+    <string name="intercept_sub_full">This feed was blocked according to your shield plan. Return to what matters most.</string>
+    <string name="intercept_headline_curious">Pause — Do you really want to watch?</string>
+    <string name="intercept_sub_curious">Take a deep breath. You can still use one of your remaining Curious allowances.</string>
+    <string name="intercept_btn_back">Return to Focus</string>
+    <string name="intercept_btn_curious">Use Curious Break</string>
+    <string name="intercept_quota_exhausted">Today\'s Curious allowance is used up</string>
+
+    <!-- Stats & Settings -->
+    <string name="stats_weekly_title">Last 7 Days Saved Scrolls</string>
+    <string name="stats_top_apps">Protection by App</string>
+    <string name="settings_curious_title">Curious Mode Settings</string>
+    <string name="settings_schedule_title">Daily Focus Schedule</string>
+    <string name="settings_notifications_title">Pause Timer Notifications</string>
+</resources>

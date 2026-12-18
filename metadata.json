@@ -1,0 +1,6 @@
+{
+  "name": "No Scrolling",
+  "description": "Productivity and focus shield app to block Reels, Shorts, and infinite scrolling across social media apps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
